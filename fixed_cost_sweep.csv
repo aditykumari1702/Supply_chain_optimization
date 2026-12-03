@@ -1,0 +1,6 @@
+fixed_cost_multiplier,total_cost_lakh,n_open,open_dcs,outbound_plus_inbound_lakh
+1,2611.841598402955,4,"Delhi NCR, Mumbai, Bengaluru, Kolkata",302.4115984029543
+3,2699.8415984029543,4,"Delhi NCR, Mumbai, Bengaluru, Kolkata",302.4115984029543
+6,2830.1535272773754,4,"Delhi NCR, Mumbai, Bengaluru, Nagpur",311.7935272773752
+10,2958.655980403336,3,"Delhi NCR, Mumbai, Nagpur",372.51598040333533
+15,3104.654698998072,3,"Delhi NCR, Bengaluru, Nagpur",418.1746989980725

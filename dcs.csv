@@ -1,0 +1,7 @@
+name,lat,lon,capacity_t,fixed_cost_month,handling_cost_per_t
+Delhi NCR,28.61,77.21,6000,1200000,310
+Mumbai,19.08,72.88,5500,1350000,340
+Bengaluru,12.97,77.59,5000,1000000,300
+Kolkata,22.57,88.36,4500,850000,280
+Hyderabad,17.39,78.49,5000,900000,290
+Nagpur,21.15,79.09,4000,650000,260

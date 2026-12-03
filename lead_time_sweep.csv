@@ -1,0 +1,10 @@
+max_lead_time_h,total_cost_lakh,n_open,service_level,open_dcs
+12,5560.838190667019,3,37.39837398373984,"Delhi NCR, Mumbai, Bengaluru"
+16,4451.90614579367,5,61.382113821138205,"Delhi NCR, Mumbai, Bengaluru, Kolkata, Nagpur"
+20,2858.3877837705527,6,95.1219512195122,"Delhi NCR, Mumbai, Bengaluru, Kolkata, Hyderabad, Nagpur"
+24,2631.9711363147044,5,100.0,"Delhi NCR, Mumbai, Bengaluru, Kolkata, Hyderabad"
+28,2631.9711363147044,5,100.0,"Delhi NCR, Mumbai, Bengaluru, Kolkata, Hyderabad"
+32,2611.841598402955,4,100.0,"Delhi NCR, Mumbai, Bengaluru, Kolkata"
+36,2611.841598402955,4,100.0,"Delhi NCR, Mumbai, Bengaluru, Kolkata"
+48,2611.841598402955,4,100.0,"Delhi NCR, Mumbai, Bengaluru, Kolkata"
+72,2611.841598402955,4,100.0,"Delhi NCR, Mumbai, Bengaluru, Kolkata"
